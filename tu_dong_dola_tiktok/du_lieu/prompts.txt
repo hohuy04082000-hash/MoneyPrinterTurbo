@@ -1,0 +1,1 @@
+Dán prompt vào đây — mỗi dòng 1 prompt cho ảnh tương ứng (01, 02...). Chỉ 1 dòng = dùng chung cho tất cả.
